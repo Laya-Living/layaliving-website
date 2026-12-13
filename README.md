@@ -43,3 +43,4 @@ Production on Vercel, auto-deploys on push to `main`. This project's env vars ar
 - **W.3** Recommendations tool (DB schema, filters, CMS-editable entries)
 - **W.4** Content curation (populate ~80 recommendations)
 - **W.5** Custom domain swap: `www.layaliving.ch` from Squarespace → Vercel
+
