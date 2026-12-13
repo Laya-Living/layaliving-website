@@ -30,7 +30,7 @@ export default function ContactPage() {
             <div className="v">
               <a href="mailto:info.layaliving@gmail.com">info.layaliving@gmail.com</a>
             </div>
-            <p>The fastest way to reach us. Write in any language below.</p>
+            <p>The fastest way to reach us. Write to us in German or English.</p>
           </div>
 
           <div className="contact-block">
