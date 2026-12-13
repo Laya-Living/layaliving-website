@@ -19,7 +19,7 @@ export const apartment = {
   },
   checkin: {
     from: "15:00",
-    until: "11:00",
+    until: "10:00",
   },
   host: {
     name: "Elin & Florian",
@@ -67,8 +67,8 @@ export const FAQ: FaqEntry[] = [
   {
     id: 1, category: "checkin",
     question: "What time can I check in and check out?",
-    answer: "Check-in: from 15:00 (3:00 PM)\nCheck-out: by 11:00 AM\n\nNeed an early check-in or late check-out? Just let us know — we'll do our best.",
-    keywords: "checkin checkout time arrival departure 15:00 11:00 early late",
+    answer: "Check-in: from 15:00 (3:00 PM)\nCheck-out: by 10:00 AM\n\nNeed an early check-in or late check-out? Just let us know — we'll do our best.",
+    keywords: "checkin checkout time arrival departure 15:00 10:00 early late",
   },
   {
     id: 2, category: "checkin",
@@ -107,7 +107,7 @@ export const FAQ: FaqEntry[] = [
   {
     id: 3, category: "location",
     question: "Where is the apartment?",
-    answer: "Nidfeldstrasse 2G, 6010 Kriens — about 10 minutes from Lucerne by bus 14, or 10 minutes from the Mattenhof S-Bahn stop on foot.",
+    answer: "Nidfeldstrasse 2G, 6010 Kriens — about 10 minutes from Lucerne by bus 30, or 10 minutes from the Mattenhof S-Bahn stop on foot.",
     keywords: "location address standort kriens luzern lucerne where",
   },
   {
@@ -291,13 +291,13 @@ export const FAQ: FaqEntry[] = [
   {
     id: 25, category: "getting-there",
     question: "How do I get here by public transport?",
-    answer: "From Lucerne train station, take bus 14 toward Horw Zentrum to 'Kriens, Nidfeld'. About 10 minutes on the bus, then a short walk to the building.",
-    keywords: "bus 14 public transport nidfeld kriens luzern station",
+    answer: "From Lucerne train station, take bus 30 to 'Kriens, Nidfeld'. About 10 minutes on the bus, then a short walk to the building.",
+    keywords: "bus 30 public transport nidfeld kriens luzern station",
   },
   {
     id: 26, category: "getting-there",
     question: "How do I get here from Zurich Airport?",
-    answer: "Train to Luzern Bahnhof (about 80 minutes, usually direct), then bus 14 to Kriens, Nidfeld. A full arrival guide goes out by email two days before check-in.\n\n[Plan your journey on SBB.ch →](https://www.sbb.ch/en/buying/pages/fahrplan/fahrplan.xhtml?von=Z%C3%BCrich+Flughafen&nach=Kriens%2C+Nidfeld)",
+    answer: "Train to Luzern Bahnhof (about 80 minutes, usually direct), then bus 30 to Kriens, Nidfeld. A full arrival guide goes out by email two days before check-in.\n\n[Plan your journey on SBB.ch →](https://www.sbb.ch/en/buying/pages/fahrplan/fahrplan.xhtml?von=Z%C3%BCrich+Flughafen&nach=Kriens%2C+Nidfeld)",
     keywords: "zurich airport train arrival",
   },
 

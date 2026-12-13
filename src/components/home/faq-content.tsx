@@ -11,7 +11,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       {
         n: "01",
         q: "What time can I check in and check out?",
-        a: "Check-in from 3:00 PM. Check-out by 11:00 AM. If you need an early check-in or late check-out, just ask — we'll do our best.",
+        a: "Check-in from 3:00 PM. Check-out by 10:00 AM. If you need an early check-in or late check-out, just ask — we'll do our best.",
       },
       {
         n: "02",
@@ -35,7 +35,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       {
         n: "04",
         q: "Where is the apartment?",
-        a: "The apartment is in the Nidfeldquartier in Kriens — about 10 minutes from Lucerne by bus 14.",
+        a: "The apartment is in the Nidfeldquartier in Kriens — about 10 minutes from Lucerne by bus 30.",
       },
       {
         n: "05",
@@ -97,7 +97,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
         q: "How do I get here by public transport?",
         a: (
           <>
-            From Lucerne train station, take bus <strong>14</strong> toward Horw Zentrum to <strong>Kriens, Nidfeld</strong>. About 10 minutes on the bus, then a short walk to the building.{" "}
+            From Lucerne train station, take bus <strong>30</strong> to <strong>Kriens, Nidfeld</strong>. About 10 minutes on the bus, then a short walk to the building.{" "}
             <a href="https://www.sbb.ch/en/buying/pages/fahrplan/fahrplan.xhtml?von=Luzern&nach=Kriens%2C+Nidfeld" target="_blank" rel="noopener noreferrer">Plan your journey on SBB.ch →</a>
           </>
         ),
@@ -117,7 +117,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
         q: "How do I get here from Zurich Airport?",
         a: (
           <>
-            Train to Luzern Bahnhof — about 80 minutes, usually direct. Then bus 14 to Kriens, Nidfeld. A full arrival guide goes out by message two days before check-in.{" "}
+            Train to Luzern Bahnhof — about 80 minutes, usually direct. Then bus 30 to Kriens, Nidfeld. A full arrival guide goes out by message two days before check-in.{" "}
             <a href="https://www.sbb.ch/en/buying/pages/fahrplan/fahrplan.xhtml?von=Z%C3%BCrich+Flughafen&nach=Kriens%2C+Nidfeld" target="_blank" rel="noopener noreferrer">Plan your journey on SBB.ch →</a>
           </>
         ),

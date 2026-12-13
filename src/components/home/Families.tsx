@@ -40,7 +40,7 @@ export function Families() {
             flat cycle path that takes you car-free into Lucerne old town in
             about ten minutes. A Nextbike station is in front of the building.
             The bus stop is across the street — about 10 minutes to Lucerne old
-            town on bus 14.
+            town on bus 30.
           </p>
           <p>
             Rigi and Pilatus are reachable within the hour by bus, boat, and

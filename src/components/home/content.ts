@@ -131,7 +131,7 @@ export type FaqItem = { n: string; q: string; a: string };
 export const FAQ: FaqItem[] = [
   {
     n: "01", q: "What are the check-in and check-out times?",
-    a: "Self check-in from 15:00 on arrival day; check-out by 11:00. Late check-out is usually possible for a small fee — just ask.",
+    a: "Self check-in from 15:00 on arrival day; check-out by 10:00. Late check-out is usually possible for a small fee — just ask.",
   },
   {
     n: "02", q: "Are bikes available?",
@@ -143,7 +143,7 @@ export const FAQ: FaqItem[] = [
   },
   {
     n: "04", q: "How do I get there from Zurich Airport?",
-    a: "One hour by direct train to Luzern Bahnhof, then a ten-minute taxi or the №14 bus to Kriens, Nidfeld. Our full arrival guide is sent by email two days before.",
+    a: "One hour by direct train to Luzern Bahnhof, then a ten-minute taxi or the №30 bus to Kriens, Nidfeld. Our full arrival guide is sent by email two days before.",
   },
   {
     n: "05", q: "What is your cancellation policy?",

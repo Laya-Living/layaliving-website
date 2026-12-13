@@ -37,7 +37,7 @@ export default function LocationPage() {
 
       {/* ─── Transit ledger ─── */}
       <div className="loc-stats">
-        <Stat k="Lucerne old town" n="10" unit="min" mode="by bus (Bus 14)" />
+        <Stat k="Lucerne old town" n="10" unit="min" mode="by bus (Bus 30)" />
         <Stat k="Mount Pilatus base" n="15" unit="min" mode="by bus from Kriens Sternmatt" />
         <Stat k="Zurich airport" n="50 / 80" unit="min" mode="by car / by train" />
         <Stat k="Engelberg (Mt. Titlis)" n="35 / 60" unit="min" mode="by car / by train" />
@@ -60,7 +60,7 @@ export default function LocationPage() {
             Getting around, <span className="it-accent">effortlessly</span>.
           </h2>
           <p>
-            Bus No. 14 stops right in front of the building and takes you to
+            Bus No. 30 stops right in front of the building and takes you to
             Lucerne main station in about ten minutes. Mattenhof S-Bahn station
             is a short walk away — from there it&apos;s around five minutes by
             train to Lucerne Bahnhof.
@@ -71,7 +71,7 @@ export default function LocationPage() {
             the old town in about ten minutes.
           </p>
           <div className="ledger">
-            <div><div className="k">Bus</div><div className="v">№ 14 · at the door</div></div>
+            <div><div className="k">Bus</div><div className="v">№ 30 · at the door</div></div>
             <div><div className="k">Train</div><div className="v">Mattenhof S-Bahn · 10 min walk</div></div>
             <div><div className="k">Bikes</div><div className="v">To rent nearby</div></div>
             <div><div className="k">Parking</div><div className="v">~CHF 1 / hour</div></div>
@@ -109,7 +109,7 @@ export default function LocationPage() {
           <h3>The old town, ten minutes away.</h3>
           <p>
             Café tables by the Reuss, the Chapel Bridge, cobblestone lanes that
-            open into sun-lit squares. Take bus 14 from the front door, and
+            open into sun-lit squares. Take bus 30 from the front door, and
             you&apos;re in the middle of it in ten minutes.
           </p>
         </figure>
