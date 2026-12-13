@@ -25,6 +25,36 @@ export default function DatenschutzPage() {
           </a>
           .
         </p>
+        <p>
+          Für anonyme Besucherstatistiken nutzen wir Vercel Web Analytics.
+          Dabei werden keine Cookies gesetzt und keine personenbezogenen
+          Profile erstellt; erfasst werden nur aggregierte Angaben wie
+          aufgerufene Seiten, Herkunftsland und Gerätetyp. Weitere
+          Informationen findest du auf{" "}
+          <a
+            href="https://vercel.com/legal/privacy-policy"
+            className="underline underline-offset-4"
+            target="_blank"
+            rel="noreferrer"
+          >
+            vercel.com/legal/privacy-policy
+          </a>
+          .
+        </p>
+        <p>
+          Auf einigen Seiten binden wir Karten von Google Maps ein. Beim
+          Laden der Karte wird deine IP-Adresse an Google übermittelt. Mehr
+          dazu in der{" "}
+          <a
+            href="https://policies.google.com/privacy"
+            className="underline underline-offset-4"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Datenschutzerklärung von Google
+          </a>
+          .
+        </p>
         <p className="text-sm">
           Fragen zum Datenschutz: <a
             href="mailto:info.layaliving@gmail.com"
