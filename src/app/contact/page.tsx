@@ -44,7 +44,7 @@ export default function ContactPage() {
 
           <div className="contact-block">
             <div className="k">Languages</div>
-            <div className="v v--small">Deutsch · English · Italiano · Français</div>
+            <div className="v v--small">Deutsch · English</div>
           </div>
 
           <div className="contact-block" style={{ marginTop: "auto" }}>
