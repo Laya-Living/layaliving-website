@@ -5,7 +5,7 @@ const CELLS: [string, string | ReactNode][] = [
   ["Coordinates", "47°03′N · 8°17′E"],
   ["Accommodation", "Up to four Guests"],
   ["Views", "Rigi, Bürgenstock and Alps in the background"],
-  ["From", <span key="price">CHF 295 / Night <span style={{ fontSize: "0.72em", opacity: 0.65, fontWeight: 400 }}>· approx. USD 330 / EUR 305</span></span>],
+  ["From", <span key="price">CHF 265 / Night <span style={{ fontSize: "0.72em", opacity: 0.65, fontWeight: 400 }}>· approx. USD 295 / EUR 275</span></span>],
 ];
 
 export function Spec() {
