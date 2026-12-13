@@ -22,7 +22,7 @@ export const apartment = {
     until: "10:00",
   },
   host: {
-    name: "Elin & Florian",
+    name: "Vivien & Lucio",
     email: "info.layaliving@gmail.com",
   },
 };
