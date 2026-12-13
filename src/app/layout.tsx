@@ -31,13 +31,13 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Laya Living — A little paradise near Lucerne",
+  title: "Holiday Apartment Lucerne | Ferienwohnung Luzern – Laya Living",
   description:
-    "Thoughtfully designed apartment in Kriens near Lucerne. Ten minutes by bus to the old town, easy train connections to Pilatus, Rigi and Engelberg.",
+    "Holiday apartment (Ferienwohnung) in Kriens near Lucerne for up to 4 guests. Book direct from CHF 265 per night. Ten minutes by bus to the old town, easy connections to Pilatus, Rigi and Engelberg.",
   metadataBase: new URL("https://layaliving.ch"),
   openGraph: {
-    title: "Laya Living",
-    description: "A little paradise near Lucerne.",
+    title: "Laya Living – Holiday Apartment in Lucerne",
+    description: "A thoughtfully designed holiday apartment in Kriens near Lucerne, for up to 4 guests.",
     type: "website",
   },
 };
